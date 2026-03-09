@@ -1,0 +1,166 @@
+.contact {
+    background-color: #020617;
+    background-image: radial-gradient(#334155 1px, transparent 1px);
+    background-size: 30px 30px;
+    color: #F1F5F9;
+    padding: 120px 80px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 45px;
+    color: #F1F5F9;
+}
+
+.linkArea {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.linkArea a:hover {
+    transform: scale(1.05);
+}
+
+.links {
+    background-color: #354358;
+    border: 1px solid #5e6f86;
+    padding: 5px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 80px;
+}
+
+.email-text{
+    color: #F1F5F9;
+    font-size: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    svg {
+        width: 30px;
+        height: auto;
+    }
+}
+
+.mail {
+    background-color: #354358;
+    border: 1px solid #5e6f86;
+    padding: 5px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 350px;
+}
+
+.mail:hover {
+    transform: scale(1.05);
+}
+
+.empid {
+    background-color: #354358;
+    border: 1px solid #5e6f86;
+    padding: 5px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 350px;   
+}
+
+.empid:hover {
+    transform: scale(1.05);
+}
+
+.empId-text {
+    color: #F1F5F9;
+    font-size: 20px;
+}
+
+/* Small Laptop (≤1024px) */
+@media (max-width: 1024px) {
+    .contact {
+        padding: 100px 50px;
+    }
+}
+
+/* Tablet (≤768px) */
+@media (max-width: 768px) {
+    .contact {
+        padding: 80px 30px;
+    }
+
+    .contact h2 {
+        font-size: 36px;
+    }
+
+    .linkArea {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .mail,
+    .empid {
+        width: 100%;
+        max-width: 340px;
+    }
+}
+
+/* Mobile (≤480px) */
+@media (max-width: 480px) {
+    .contact {
+        padding: 80px 16px;
+    }
+
+    .contact h2 {
+        font-size: 30px;
+    }
+
+    .email-text,
+    .empId-text {
+        font-size: 15px;
+    }
+
+    .mail,
+    .empid {
+        width: 90%;
+        height: auto;
+        padding: 12px;
+    }
+}
+
+.linkArea{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+}
+
+/* Mail + EmpID column */
+.infoArea{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    align-items:center;
+}
+
+/* Social icons row */
+.socialArea{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-evenly;
+    min-width: 350px;
+    gap:20px;
+}

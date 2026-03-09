@@ -1,0 +1,379 @@
+.about {
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: #F1F5F9;
+    padding: 120px 10%;
+    overflow: hidden;
+    position: relative;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+/* animated background blobs */
+
+.about::before,
+.about::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, #3B82F6, transparent);
+    opacity: 0.15;
+    filter: blur(80px);
+    animation: blobMove 12s infinite alternate ease-in-out;
+}
+
+.about::before {
+    top: -100px;
+    left: -100px;
+}
+
+.about::after {
+    bottom: -120px;
+    right: -120px;
+    animation-delay: 4s;
+}
+
+@keyframes blobMove {
+
+    0% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(60px, 40px);
+    }
+
+    100% {
+        transform: translate(-40px, 60px);
+    }
+
+}
+
+/* container */
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* layout */
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+/* LEFT CONTENT */
+
+.left-content {
+    max-width: 600px;
+    margin: 1rem;
+}
+
+/* TEXT ANIMATION */
+
+.left-content h1 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1s ease forwards;
+}
+
+/* gradient name */
+
+.highlight {
+    background: linear-gradient(90deg, #3B82F6, #60A5FA, #38BDF8);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* role */
+
+.role {
+    font-size: 26px;
+    margin-top: 10px;
+    color: #93C5FD;
+    letter-spacing: 2px;
+
+    display: inline-block;
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #93C5FD;
+
+    animation: typeAndErase 5s steps(20) infinite;
+
+}
+
+/* description */
+
+.abt {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #cbd5f5;
+    line-height: 1.7;
+    max-width: 550px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1s ease forwards;
+    animation-delay: .6s;
+}
+
+/* BUTTON AREA */
+
+.about-buttons {
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1s ease forwards;
+    animation-delay: .9s;
+
+}
+
+/* TEXT FADE ANIMATION */
+
+@keyframes fadeUp {
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* BUTTONS */
+
+.btn-primary {
+    background: linear-gradient(135deg, #2563EB, #3B82F6);
+    border: none;
+    padding: 14px 32px;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    transition: all .35s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(59, 130, 246, 0.5);
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 14px 32px;
+    color: #F1F5F9;
+    font-size: 18px;
+    border-radius: 10px;
+    transition: all .35s ease;
+}
+
+.btn-secondary:hover {
+    background: #0F172A;
+    border-color: #3B82F6;
+    transform: translateY(-4px);
+}
+
+/* IMAGE SECTION */
+
+.image-wrapper {
+    position: relative;
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* soft glow halo */
+
+.image-wrapper::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #3B82F6, transparent 70%);
+    opacity: 0.25;
+    filter: blur(60px);
+    animation: floatGlow 6s ease-in-out infinite alternate;
+    z-index: 0;
+}
+
+/* subtle ring */
+
+.image-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    border: 2px solid rgba(147, 197, 253, 0.25);
+    z-index: 0;
+}
+
+/* profile image */
+
+.image-wrapper img {
+    width: 320px;
+    border-radius: 50%;
+    display: block;
+    position: relative;
+    z-index: 1;
+}
+
+/* floating glow animation */
+
+@keyframes floatGlow {
+
+    0% {
+        transform: translateY(0px) scale(1);
+        opacity: 0.2;
+    }
+
+    50% {
+        transform: translateY(-10px) scale(1.05);
+        opacity: 0.35;
+    }
+
+    100% {
+        transform: translateY(5px) scale(1);
+        opacity: 0.2;
+    }
+
+}
+
+/* TYPE ANIMATION */
+
+@keyframes typeAndErase {
+    0% {
+        width: 0;
+    }
+
+    40% {
+        width: 18.5ch;
+    }
+
+    60% {
+        width: 18.5ch;
+    }
+
+    100% {
+        width: 0;
+    }
+}
+
+/* CURSOR BLINK */
+
+@keyframes blink {
+
+    0%,
+    100% {
+        border-color: transparent;
+    }
+
+    50% {
+        border-color: #93C5FD;
+    }
+}
+
+/* Small Laptop */
+
+@media (max-width: 1024px) {
+    .about {
+        padding: 100px 6%;
+        gap: 40px;
+    }
+
+    .left-content h1 {
+        font-size: 42px;
+    }
+
+    .abt {
+        font-size: 18px;
+    }
+
+    .image-wrapper img {
+        width: 260px;
+    }
+
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .about {
+        height: auto;
+        padding: 100px 5% 60px;
+    }
+
+    .about-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .about-buttons {
+        justify-content: center;
+    }
+
+    .left-content h1 {
+        font-size: 36px;
+    }
+
+    .role {
+        font-size: 20px;
+    }
+
+    .abt {
+        font-size: 17px;
+    }
+
+    .image-wrapper img {
+        width: 220px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .left-content h1 {
+        font-size: 28px;
+    }
+
+    .role {
+        font-size: 17px;
+    }
+
+    .abt {
+        font-size: 15px;
+    }
+
+    .about-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        font-size: 16px;
+        padding: 12px 20px;
+    }
+
+    .image-wrapper img {
+        width: 180px;
+    }
+
+}

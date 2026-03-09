@@ -1,0 +1,54 @@
+.home {
+    background-color: #020617;
+    background-image: radial-gradient(#334155 1px, transparent 1px);
+    background-size: 30px 30px;
+    color: #F1F5F9;
+    padding: 120px 80px;
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home h1 {
+    font-size: 48px;
+}
+
+.home p {
+    color: #CBD5F5;
+    margin: 20px 0;
+    font-size: 25px;
+}
+
+.home-buttons button {
+    margin: 10px;
+}
+
+.btn-primary {
+    background: #2563EB;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 6px;
+    font-size: 25px;
+}
+
+.btn-primary:hover {
+    background: #1D4ED8;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid #334155;
+    padding: 12px 25px;
+    color: #F1F5F9;
+    border-radius: 6px;
+    font-size: 25px;
+}
+
+.btn-secondary:hover {
+    cursor: pointer;
+    background-color: #0F172A;
+}
